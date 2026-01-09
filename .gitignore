@@ -1,0 +1,44 @@
+# ======================
+# NetBeans (Java Swing)
+# ======================
+/nbproject/private/
+/build/
+/dist/
+/nbbuild/
+/out/
+*.class
+
+# ======================
+# Logs y temporales
+# ======================
+*.log
+*.tmp
+*.swp
+*.bak
+
+# ======================
+# Sistemas operativos
+# ======================
+# Windows
+Thumbs.db
+Desktop.ini
+
+# macOS
+.DS_Store
+
+# Linux
+*~
+
+# ======================
+# Otros IDEs (opcional)
+# ======================
+.idea/
+*.iml
+.vscode/
+.project
+.classpath
+
+# ======================
+# Errores JVM
+# ======================
+hs_err_pid*
